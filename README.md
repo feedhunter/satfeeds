@@ -13,6 +13,9 @@ SatFeeds ist ein Plugin für Enigma2 (getestet mit OpenATV 8.0.1 auf einem Octag
 - Zweite Feedquelle (optional): Feedmeldungen aus dem Forum rolisat.de, einzeln oder zusammen mit Satelliweb; Spalte „Quelle“ in der Liste
 - Benachrichtigungen: Regeln aus Suchbegriff, Kategorie, Quelle und „nur unverschlüsselt“; bei einem passenden neuen Feed erscheint eine Einblendung
 - Kategoriefilter und Textsuche im Hauptfenster
+- Grüne „NEU“-Markierung für neu eingelesene Feeds (Bezug einstellbar: seit GUI-Start, seit letztem Besuch, bis „Alle als gesehen markieren“)
+- CSV-Export und -Import der gespeicherten Feeds (Excel/LibreOffice, Sicherung)
+- Gegliedertes MENU mit Überschriften
 - Zap-Meldung beim Umschalten auf einen Feed
 - Monatsstatistik mit Vormonatsvergleich
 - Deutsch und Englisch, je nach Spracheinstellung der Box
@@ -20,18 +23,18 @@ SatFeeds ist ein Plugin für Enigma2 (getestet mit OpenATV 8.0.1 auf einem Octag
 
 ## Download und Installation
 
-Aktuelle Version: **3.1**
+Aktuelle Version: **3.2**
 
-- [Plugin (.ipk)](https://github.com/feedhunter/satfeeds/releases/download/v3.1/enigma2-plugin-extensions-satfeeds_3.1_all.ipk)
-- [Anleitung (PDF, Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.1/SatFeeds_Anleitung_DE.pdf)
-- [Manual (PDF, English)](https://github.com/feedhunter/satfeeds/releases/download/v3.1/SatFeeds_Manual_EN.pdf)
-- [Changelog (Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.1/CHANGELOG_Satfeeds_de.txt) · [Changelog (English)](https://github.com/feedhunter/satfeeds/releases/download/v3.1/CHANGELOG_Satfeeds_en.txt)
+- [Plugin (.ipk)](https://github.com/feedhunter/satfeeds/releases/download/v3.2/enigma2-plugin-extensions-satfeeds_3.2_all.ipk)
+- [Anleitung (PDF, Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.2/SatFeeds_Anleitung_DE.pdf)
+- [Manual (PDF, English)](https://github.com/feedhunter/satfeeds/releases/download/v3.2/SatFeeds_Manual_EN.pdf)
+- [Changelog (Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.2/CHANGELOG_Satfeeds_de.txt) · [Changelog (English)](https://github.com/feedhunter/satfeeds/releases/download/v3.2/CHANGELOG_Satfeeds_en.txt)
 - [Alle Versionen](https://github.com/feedhunter/satfeeds/releases)
 
 Die Datei `.ipk` nach `/tmp` auf die Box kopieren und im Terminal ausführen:
 
 ```
-opkg install --force-reinstall /tmp/enigma2-plugin-extensions-satfeeds_3.1_all.ipk
+opkg install --force-reinstall /tmp/enigma2-plugin-extensions-satfeeds_3.2_all.ipk
 ```
 
 Danach fragt die Box, ob die GUI neu gestartet werden soll. Alternativ: `killall -9 enigma2`.
@@ -74,6 +77,9 @@ SatFeeds is a plugin for Enigma2 (tested with OpenATV 8.0.1 on an Octagon SF8008
 - Message when zapping to a feed
 - Notifications: rules made of search term, category, source and "unencrypted only"; a matching new feed shows an overlay
 - Category filter and text search in the main window
+- Green "NEW" marker for newly read feeds (reference selectable: since GUI start, since last visit, until "Mark all as seen")
+- CSV export and import of the saved feeds (Excel/LibreOffice, backup)
+- Structured MENU with headings
 - Monthly statistics with comparison to the previous month
 - Save feeds (key 0) and show them (key PLAY, with category, filter by category and text search; delete entries again): your own archive to see when a feed was on air before, on which satellite and with which parameters (data or parts of the parameters often repeat)
 - German and English, depending on the language setting of the receiver
@@ -81,17 +87,17 @@ SatFeeds is a plugin for Enigma2 (tested with OpenATV 8.0.1 on an Octagon SF8008
 
 ### Download and installation
 
-Current version: **3.1**
+Current version: **3.2**
 
-- [Plugin (.ipk)](https://github.com/feedhunter/satfeeds/releases/download/v3.1/enigma2-plugin-extensions-satfeeds_3.1_all.ipk)
-- [Manual (PDF, English)](https://github.com/feedhunter/satfeeds/releases/download/v3.1/SatFeeds_Manual_EN.pdf) · [Anleitung (PDF, Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.1/SatFeeds_Anleitung_DE.pdf)
-- [Changelog (English)](https://github.com/feedhunter/satfeeds/releases/download/v3.1/CHANGELOG_Satfeeds_en.txt) · [Changelog (Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.1/CHANGELOG_Satfeeds_de.txt)
+- [Plugin (.ipk)](https://github.com/feedhunter/satfeeds/releases/download/v3.2/enigma2-plugin-extensions-satfeeds_3.2_all.ipk)
+- [Manual (PDF, English)](https://github.com/feedhunter/satfeeds/releases/download/v3.2/SatFeeds_Manual_EN.pdf) · [Anleitung (PDF, Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.2/SatFeeds_Anleitung_DE.pdf)
+- [Changelog (English)](https://github.com/feedhunter/satfeeds/releases/download/v3.2/CHANGELOG_Satfeeds_en.txt) · [Changelog (Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.2/CHANGELOG_Satfeeds_de.txt)
 - [All versions](https://github.com/feedhunter/satfeeds/releases)
 
 Copy the `.ipk` file to `/tmp` on the receiver and run in a terminal:
 
 ```
-opkg install --force-reinstall /tmp/enigma2-plugin-extensions-satfeeds_3.1_all.ipk
+opkg install --force-reinstall /tmp/enigma2-plugin-extensions-satfeeds_3.2_all.ipk
 ```
 
 The receiver then asks whether to restart the GUI. Alternatively: `killall -9 enigma2`.
