@@ -1,11 +1,11 @@
 {
   "name": "SatFeeds",
-  "version": "3.4",
-  "display": "3.4",
-  "ipk_url": "https://github.com/feedhunter/satfeeds/releases/download/v3.4/enigma2-plugin-extensions-satfeeds_3.4_all.ipk",
-  "ipk_file": "enigma2-plugin-extensions-satfeeds_3.4_all.ipk",
-  "sha256": "a0e4ba75dee06c0a00a49bfcb23cfb319491983689eb772c3a8e965c846d8209",
-  "size": 84054,
-  "changes_de": "Neu: Signalfenster nach dem Umschalten und per Taste (Standard TXT) mit Sender-ID, Qualität, Pegel, Lock, SID/PIDs, CA-ID und Videoauflösung; Layout-Korrekturen in Hauptfenster, Einstellungen und gespeicherten Feeds.",
-  "changes_en": "New: signal window after switching and on a key (default TEXT) with channel ID, quality, level, lock, SID/PIDs, CA ID and video resolution; layout fixes in main window, settings and saved feeds."
+  "version": "3.5",
+  "display": "3.5",
+  "ipk_url": "https://github.com/feedhunter/satfeeds/releases/download/v3.5/enigma2-plugin-extensions-satfeeds_3.5_all.ipk",
+  "ipk_file": "enigma2-plugin-extensions-satfeeds_3.5_all.ipk",
+  "sha256": "dd4a4428171892e7d8bcdc7ab7d8f5cb0d641c2c7a11f250054250351f66a6b6",
+  "size": 85418,
+  "changes_de": "Behoben: Einblendung bei neuem Feed zeigte nur die erste Zeile. Signalfenster: SID „-“ ohne Signal, Videozeile nennt 4:2:2/verschlüsselt. Einstellungen neu gegliedert („Optische Anpassungen“), Update-Prüfung ganz unten.",
+  "changes_en": "Fixed: the new-feed pop-up showed only the first line. Signal window: SID “-” without signal, video line names 4:2:2/encrypted. Settings regrouped (“Visual adjustments”), update check moved to the bottom."
 }
