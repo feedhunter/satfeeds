@@ -28,18 +28,18 @@ SatFeeds ist ein Plugin für Enigma2 (getestet mit OpenATV 8.0.1 auf einem Octag
 
 ## Download und Installation
 
-Aktuelle Version: **3.5**
+Aktuelle Version: **3.5.1**
 
-- [Plugin (.ipk)](https://github.com/feedhunter/satfeeds/releases/download/v3.5/enigma2-plugin-extensions-satfeeds_3.5_all.ipk)
-- [Anleitung (PDF, Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.5/SatFeeds_Anleitung_DE.pdf)
-- [Manual (PDF, English)](https://github.com/feedhunter/satfeeds/releases/download/v3.5/SatFeeds_Manual_EN.pdf)
-- [Changelog (Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.5/CHANGELOG_Satfeeds_de.txt) · [Changelog (English)](https://github.com/feedhunter/satfeeds/releases/download/v3.5/CHANGELOG_Satfeeds_en.txt)
+- [Plugin (.ipk)](https://github.com/feedhunter/satfeeds/releases/download/v3.5.1/enigma2-plugin-extensions-satfeeds_3.5.1_all.ipk)
+- [Anleitung (PDF, Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.5.1/SatFeeds_Anleitung_DE.pdf)
+- [Manual (PDF, English)](https://github.com/feedhunter/satfeeds/releases/download/v3.5.1/SatFeeds_Manual_EN.pdf)
+- [Changelog (Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.5.1/CHANGELOG_Satfeeds_de.txt) · [Changelog (English)](https://github.com/feedhunter/satfeeds/releases/download/v3.5.1/CHANGELOG_Satfeeds_en.txt)
 - [Alle Versionen](https://github.com/feedhunter/satfeeds/releases)
 
 Die Datei `.ipk` nach `/tmp` auf die Box kopieren und im Terminal ausführen:
 
 ```
-opkg install --force-reinstall /tmp/enigma2-plugin-extensions-satfeeds_3.5_all.ipk
+opkg install --force-reinstall /tmp/enigma2-plugin-extensions-satfeeds_3.5.1_all.ipk
 ```
 
 Danach fragt die Box, ob die GUI neu gestartet werden soll. Alternativ: `killall -9 enigma2`.
@@ -97,17 +97,17 @@ SatFeeds is a plugin for Enigma2 (tested with OpenATV 8.0.1 on an Octagon SF8008
 
 ### Download and installation
 
-Current version: **3.5**
+Current version: **3.5.1**
 
-- [Plugin (.ipk)](https://github.com/feedhunter/satfeeds/releases/download/v3.5/enigma2-plugin-extensions-satfeeds_3.5_all.ipk)
-- [Manual (PDF, English)](https://github.com/feedhunter/satfeeds/releases/download/v3.5/SatFeeds_Manual_EN.pdf) · [Anleitung (PDF, Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.5/SatFeeds_Anleitung_DE.pdf)
-- [Changelog (English)](https://github.com/feedhunter/satfeeds/releases/download/v3.5/CHANGELOG_Satfeeds_en.txt) · [Changelog (Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.5/CHANGELOG_Satfeeds_de.txt)
+- [Plugin (.ipk)](https://github.com/feedhunter/satfeeds/releases/download/v3.5.1/enigma2-plugin-extensions-satfeeds_3.5.1_all.ipk)
+- [Manual (PDF, English)](https://github.com/feedhunter/satfeeds/releases/download/v3.5.1/SatFeeds_Manual_EN.pdf) · [Anleitung (PDF, Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.5.1/SatFeeds_Anleitung_DE.pdf)
+- [Changelog (English)](https://github.com/feedhunter/satfeeds/releases/download/v3.5.1/CHANGELOG_Satfeeds_en.txt) · [Changelog (Deutsch)](https://github.com/feedhunter/satfeeds/releases/download/v3.5.1/CHANGELOG_Satfeeds_de.txt)
 - [All versions](https://github.com/feedhunter/satfeeds/releases)
 
 Copy the `.ipk` file to `/tmp` on the receiver and run in a terminal:
 
 ```
-opkg install --force-reinstall /tmp/enigma2-plugin-extensions-satfeeds_3.5_all.ipk
+opkg install --force-reinstall /tmp/enigma2-plugin-extensions-satfeeds_3.5.1_all.ipk
 ```
 
 The receiver then asks whether to restart the GUI. Alternatively: `killall -9 enigma2`.
